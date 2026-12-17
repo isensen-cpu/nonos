@@ -4,3 +4,10 @@
 
 # Harness-local permissions (machine-specific)
 .claude/settings.local.json
+
+# Secrets: API keys, PG/bkend credentials (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
