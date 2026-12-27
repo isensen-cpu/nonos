@@ -1,7 +1,7 @@
 """실행: python3 build.py  →  ../manual.html 생성 후 render.js로 PNG/PDF 출력"""
 import json
 from pages import P
-CH=[('시작 준비','1~4'),('상품등록','5~9'),('옵션·추가상품','10~14'),('상세·배송·전시','15~20'),('톡딜','21~27'),('판매 운영','28~37')]
+CH=[('시작 준비','1~4'),('상품등록','5~9'),('옵션·추가상품','10~14'),('상세·배송·전시','15~20'),('톡딜','21~30'),('판매 운영','31~40')]
 def cover():
     toc=''.join(f'<div style="display:flex;justify-content:space-between;border-top:2px solid #1b1d23;padding:13px 2px;font-size:22px;font-weight:700"><span>{a}</span><span>{b}쪽</span></div>' for a,b in CH)
     return f'''<section class="pg cv" data-name="표지"><div style="position:absolute;inset:80px 90px;display:flex;flex-direction:column;justify-content:space-between"><div><p style="font-size:26px;font-weight:700">카카오톡스토어 판매자센터</p><h1 style="font-size:92px;line-height:1.12;font-weight:900;letter-spacing:-3.5px;margin-top:16px">상품등록부터<br>톡딜까지, 메뉴별<br>운영 매뉴얼</h1></div><div style="display:flex;justify-content:space-between;align-items:flex-end;gap:120px"><div style="font-size:21px;line-height:1.6;font-weight:600;flex:none"><b style="font-size:34px;font-weight:900">노노스</b><br>2026년 12월 확인 기준</div><div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:0 44px">{toc}</div></div></div></section>'''
